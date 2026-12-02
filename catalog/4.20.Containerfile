@@ -1,6 +1,6 @@
 # The base image is expected to contain
 # /bin/opm (with serve subcommand) and /bin/grpc_health_probe
-FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v4.20
+FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v5.0.0
 
 # Copy FBC root into image at /configs and pre-populate serve cache
 ADD /catalog/4.20 /configs
