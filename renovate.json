@@ -3,7 +3,7 @@
         "github>konflux-ci/mintmaker//config/renovate/renovate.json"
     ],
     "automerge": true,
-    "platformAutomerge": true,
+    "platformAutomerge": false,
     "recreateWhen": "always",
     "rebaseWhen": "behind-base-branch"
 }
